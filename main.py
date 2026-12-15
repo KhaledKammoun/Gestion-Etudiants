@@ -3,10 +3,11 @@ from note import Note
 
 
 def afficher_message():
-    print("Bienvenue dans la gestion des étudiants et des notes")
+    print("Bienvenue dans la gestion des étudiants")
 
-afficher_message()
-e = Etudiant(1, "Ben Ali", "Sami")
-e.afficher()
-n = Note("DevOps", 15)
-n.afficher()
+if __name__ == "__main__":
+    afficher_message()
+    e = Etudiant(1, "Ben Ali", "Sami")
+    e.afficher()
+    n = Note("DevOps", 15)
+    n.afficher()
