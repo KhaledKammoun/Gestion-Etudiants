@@ -3,7 +3,7 @@ from note import Note
 
 
 def afficher_message():
-    print("Bienvenue")
+    print("Bienvenue dans la gestion des notes")
 
 
 afficher_message()
