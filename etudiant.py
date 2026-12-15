@@ -22,3 +22,7 @@ def supprimer_etudiant(matricule):
             etudiants.remove(e)
             return True
     return False
+
+def afficher_etudiants():
+    for e in etudiants:
+        e.afficher()
