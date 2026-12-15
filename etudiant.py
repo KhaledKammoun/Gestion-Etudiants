@@ -26,3 +26,9 @@ def supprimer_etudiant(matricule):
 def afficher_etudiants():
     for e in etudiants:
         e.afficher()
+        
+def rechercher_etudiant(matricule):
+    for e in etudiants:
+        if e.matricule == matricule:
+            return e
+    return None
