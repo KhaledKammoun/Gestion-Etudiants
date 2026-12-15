@@ -13,3 +13,7 @@ def ajouter_note(matiere, valeur):
     note = Note(matiere, valeur)
     notes.append(note)
     return note
+
+def calculer_moyenne():
+    total = sum(n.valeur for n in notes)
+    return total / len(notes)
