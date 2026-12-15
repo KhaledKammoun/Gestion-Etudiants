@@ -15,3 +15,10 @@ def ajouter_etudiant(matricule, nom, prenom):
     e = Etudiant(matricule, nom, prenom)
     etudiants.append(e)
     return e
+
+def supprimer_etudiant(matricule):
+    for e in etudiants:
+        if e.matricule == matricule:
+            etudiants.remove(e)
+            return True
+    return False
