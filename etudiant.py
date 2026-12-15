@@ -6,3 +6,12 @@ class Etudiant:
 
     def afficher(self):
         print(f"{self.matricule} - {self.nom} {self.prenom}")
+        
+        
+etudiants = []
+
+
+def ajouter_etudiant(matricule, nom, prenom):
+    e = Etudiant(matricule, nom, prenom)
+    etudiants.append(e)
+    return e
