@@ -5,3 +5,19 @@ class Note:
 
     def afficher(self):
         print(f"{self.matiere} : {self.valeur}/20")
+        
+notes = []
+
+
+def ajouter_note(matiere, valeur):
+    note = Note(matiere, valeur)
+    notes.append(note)
+    return note
+
+def calculer_moyenne():
+    total = sum(n.valeur for n in notes)
+    return total / len(notes)
+
+def afficher_notes():
+    for n in notes:
+        n.afficher()
