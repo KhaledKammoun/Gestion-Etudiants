@@ -11,6 +11,8 @@ class Etudiant:
 etudiants = []
 
 
+
+# Ajouter des fonctions pour gérer les étudiants
 def ajouter_etudiant(matricule, nom, prenom):
     e = Etudiant(matricule, nom, prenom)
     etudiants.append(e)
